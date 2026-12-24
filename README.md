@@ -1,5 +1,19 @@
 # Kaplumbağa Laboratuvarı
 
+## English overview
+
+An interactive browser-based cybernetics laboratory exploring Grey Walter's tortoises and Braitenberg vehicles. The simulations illustrate how sensor-to-motor connections and feedback produce observable behavior without deliberative intelligence.
+
+- **Live demo:** [Vercel](https://kaplumbaga-laboratuvari.vercel.app) · [GitHub Pages](https://iroh19.github.io/kaplumbaga-laboratuvari/)
+- **Engineering:** React, Vite, Canvas 2D, pure simulation functions and automated tests.
+- **Design:** inspired by the Systematic Program Design design recipe; world state is updated through explicit transitions.
+- **Development:** AI-assisted implementation, with the workflow, observed bugs and validation described in the Turkish README below.
+- **Run locally:** `npm install`, `npm run dev`; `npm test` runs the simulation tests.
+
+The models are educational simulations, not validated physical robot reproductions.
+
+---
+
 Braitenberg araçlarıyla tarayıcıda sibernetik deneyler. İki sensör, iki tekerlek, iki kablo: kabloları nasıl bağladığına göre araç ışıktan kaçar, ışığa saldırır, ışığın yanında durup ona "bakar" ya da onu fark edip başka yere gider. Hiçbir araç düşünmüyor; davranış yalnızca bağlantılardan doğuyor.
 
 **Canlı site:** https://kaplumbaga-laboratuvari.vercel.app
